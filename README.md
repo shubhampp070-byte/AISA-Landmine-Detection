@@ -19,24 +19,26 @@ It includes image preprocessing, dataset analysis, model training, model evaluat
 
 ## System Architecture
 
-```text
-              Input Images
-                   |
-                   v
-           Image Preprocessing
-                   |
-                   v
-          Deep Learning Models
-             /          \
-            v            v
-         RGB CNN      Thermal CNN
-            |            |
-            v            v
-          Image Classification
-                   |
-                   v
-           Detection Results
-```
+
+flowchart TD
+    A[User] --> B[Flask Web Application]
+    B --> C[Upload Image]
+    C --> D[Image Validation]
+    D --> E[Image Preprocessing]
+    E --> F[ResNet18 Model]
+    F --> G[Image Classification]
+    G --> H[Prediction and Confidence]
+    H --> I[Results Dashboard]
+
+    J[Landmine Dataset] --> K[Dataset Analysis]
+    K --> L[Training and Validation]
+    L --> M[Trained Deep Learning Models]
+    M --> F
+
+    N[Labelled Test Dataset] --> O[Model Evaluation]
+    M --> O
+    O --> P[Accuracy, Precision, Recall and F1-Score]
+
 
 ## Classification Categories
 
