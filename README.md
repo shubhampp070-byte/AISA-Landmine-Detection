@@ -166,6 +166,50 @@ This is an academic research prototype. Its predictions are not validated for op
 ### 4. Model Performance
 ![Model Performance](screenshots/model_performance.png)
 
+## Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/shubhampp070-byte/AISA-Landmine-Detection.git
+cd AISA-Landmine-Detection
+```
+
+### 2. Create a virtual environment
+
+```bash
+python -m venv venv
+```
+
+### 3. Activate the environment
+
+**Windows:**
+
+```powershell
+venv\Scripts\activate
+```
+
+### 4. Install dependencies
+
+```bash
+pip install -r Landmine_detection/requirements.txt
+```
+
+### 5. Run the application
+
+```bash
+cd Landmine_detection
+python app.py
+```
+
+### 6. Open in browser
+
+```text
+http://127.0.0.1:5000
+```
+
+**Note:** Ensure the trained model files and their expected paths are available before running predictions.
+
 ## Author
 
 **Shubham Patil**
