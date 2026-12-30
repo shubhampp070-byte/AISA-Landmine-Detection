@@ -1,0 +1,21 @@
+{
+    "architecture": "resnet18",
+    "model_file": "resnet18_landmine_balanced.pth",
+    "image_size": 224,
+    "class_names": {
+        "0": "free_zone",
+        "1": "mine_related"
+    },
+    "normalization_mean": [
+        0.485,
+        0.456,
+        0.406
+    ],
+    "normalization_std": [
+        0.229,
+        0.224,
+        0.225
+    ],
+    "free_zone_threshold": 0.46,
+    "threshold_selection": "validation_macro_f1"
+}
