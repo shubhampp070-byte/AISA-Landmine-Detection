@@ -17,9 +17,10 @@ It includes image preprocessing, dataset analysis, model training, model evaluat
 - Flask web application for image uploads.
 - Model training and evaluation pipeline.
 
+
 ## System Architecture
 
-
+```mermaid
 flowchart TD
     A[User] --> B[Flask Web Application]
     B --> C[Upload Image]
@@ -38,7 +39,7 @@ flowchart TD
     N[Labelled Test Dataset] --> O[Model Evaluation]
     M --> O
     O --> P[Accuracy, Precision, Recall and F1-Score]
-
+```
 
 ## Classification Categories
 
