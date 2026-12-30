@@ -149,6 +149,20 @@ Evaluation metrics include:
 
 This is an academic research prototype. Its predictions are not validated for operational landmine clearance or field safety. It must not be used as a substitute for certified mine-detection equipment or trained professionals.
 
+## Application Screenshots
+
+### 1. Homepage
+![Homepage](screenshots/homepage.png)
+
+### 2. Image Analysis
+![Image Analysis](screenshots/image_analysis.png)
+
+### 3. Detection Results
+![Detection Results](screenshots/detection_results.png)
+
+### 4. Model Performance
+![Model Performance](screenshots/model_performance.png)
+
 ## Author
 
 **Shubham Patil**
