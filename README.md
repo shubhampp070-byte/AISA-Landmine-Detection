@@ -1,0 +1,160 @@
+# AISA – AI-Based Landmine Detection System
+
+An AI-powered landmine detection research project using Deep Learning and Computer Vision to classify images into mine-related and free-zone categories.
+
+## Project Overview
+
+The project explores automated image-based landmine detection using Convolutional Neural Networks (CNN) and ResNet18 architectures.
+
+It includes image preprocessing, dataset analysis, model training, model evaluation and a Flask-based web interface.
+
+## Key Features
+
+- RGB and thermal image processing.
+- CNN-based image classification.
+- ResNet18-based deep learning model.
+- Image preprocessing and dataset validation.
+- Flask web application for image uploads.
+- Model training and evaluation pipeline.
+
+## System Architecture
+
+```text
+              Input Images
+                   |
+                   v
+           Image Preprocessing
+                   |
+                   v
+          Deep Learning Models
+             /          \
+            v            v
+         RGB CNN      Thermal CNN
+            |            |
+            v            v
+          Image Classification
+                   |
+                   v
+           Detection Results
+```
+
+## Classification Categories
+
+| Class | Description |
+|---|---|
+| free_zone | Images classified as free-zone |
+| mine_related | Images classified as mine-related |
+
+## Models
+
+| Model | File |
+|---|---|
+| ResNet18 | resnet18_landmine_balanced.pth |
+| RGB CNN | rgb_cnn_model.pth |
+| Thermal CNN | thermal_cnn_model.pth |
+
+## Technologies Used
+
+- Python
+- PyTorch
+- CNN
+- ResNet18
+- OpenCV / Image Processing
+- Flask
+- HTML, CSS and JavaScript
+- Pandas
+
+## Project Structure
+
+```text
+AISA-Landmine-Detection/
+│
+├── DatainBrief_dataset_1/
+│   ├── models/
+│   ├── results/
+│   └── src/
+│
+├── Landmine_detection/
+│   ├── static/
+│   │   ├── script.js
+│   │   ├── style.css
+│   │   └── uploads/
+│   ├── templates/
+│   │   └── index.html
+│   ├── app.py
+│   ├── aisa_app_updated.py
+│   └── requirements.txt
+│
+└── .gitignore
+```
+
+## Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/shubhampp070-byte/AISA-Landmine-Detection.git
+```
+
+2. Navigate into the project:
+
+```bash
+cd AISA-Landmine-Detection
+```
+
+3. Create a virtual environment:
+
+```bash
+python -m venv .venv
+```
+
+4. Activate it on Windows:
+
+```bash
+.venv\Scripts\activate
+```
+
+5. Install dependencies:
+
+```bash
+pip install -r Landmine_detection/requirements.txt
+```
+
+Additional dependencies required by the training and inference scripts should be installed according to their imports.
+
+6. Run the Flask application using the verified application entry point.
+
+## Model Evaluation
+
+The project includes dataset analysis, preprocessing and model evaluation scripts.
+
+Evaluation metrics include:
+- Accuracy
+- Precision
+- Recall
+- F1-score
+- Confusion Matrix
+
+*Insert verified final evaluation results here.*
+
+## Future Scope
+
+- Improve classification performance.
+- Explore advanced deep learning architectures.
+- Optimize models for real-time inference.
+- Improve deployment and visualization.
+- Extend evaluation using diverse datasets.
+
+## Disclaimer
+
+This is an academic research prototype. Its predictions are not validated for operational landmine clearance or field safety. It must not be used as a substitute for certified mine-detection equipment or trained professionals.
+
+## Author
+
+**Shubham Patil**
+
+GitHub: [@shubhampp070-byte](https://github.com/shubhampp070-byte)
+
+---
+
+If you find this project interesting, consider giving the repository a star!
